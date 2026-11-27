@@ -171,5 +171,4 @@ Fatal Attraction (Bairee) (1.2)
 Pendant (Pendant PLTVE) (1.2)
 L (Cancellation Speedrun 69) (2.5.5)
 Swear (Bypassed 3) (SuperEd, cs188 Rematch, Boris Rematch, Vinesauce Rematch, and [chuddy cornball]Vlogs Rematch) (2.5)
-MISLEADING (MickeyToots) (2.5.5)
-Bypassed (Leland, Homer doing the "finger", Matt Rose, [chuddy cornball]Vlogs, and Emkay) (Unlocked by pressing 7 in Humanity) (1.5)
+MISLEADING (MickeyToots) (2.5.5) [why]
